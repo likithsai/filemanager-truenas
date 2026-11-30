@@ -1,0 +1,13 @@
+{
+  "name": "truenas-fb-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0",
+    "multer": "^2.5.0",
+    "redis": "^4.7.0",
+    "uuid": "^11.1.1"
+  }
+}

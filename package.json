@@ -1,0 +1,11 @@
+{
+  "name": "truenas-filebrowser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Docker Compose build entry point for the TrueNAS File Browser",
+  "scripts": {
+    "build": "docker compose config --quiet && docker compose build",
+    "create:truenas-app": "node scripts/create-truenas-app.js",
+    "export:docker": "docker buildx build --platform linux/amd64 --load --tag truenas-filebrowser-backend:latest ./backend && docker buildx build --platform linux/amd64 --load --tag truenas-filebrowser-frontend:latest ./frontend && mkdir -p dist && docker save --output dist/truenas-filebrowser-linux-amd64.tar truenas-filebrowser-backend:latest truenas-filebrowser-frontend:latest"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "truenas-fb-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.7.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "npm run tailwind:build && react-scripts start",
+    "build": "npm run tailwind:build && react-scripts build",
+    "typecheck": "tsc --noEmit",
+    "tailwind:build": "tailwindcss -i ./src/tailwind.css -o ./src/tailwind.generated.css"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "tailwindcss": "3.4.17",
+    "typescript": "^4.9.5"
+  }
+}
